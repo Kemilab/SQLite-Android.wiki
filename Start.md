@@ -106,10 +106,5 @@ U istom package-u kreirati ćemo 6 datoteka.
 
 ![image](https://github.com/Kemilab/SQLite-Android/assets/105297178/e49ad743-e372-4a61-9f0a-edf28f3a3f3a)
 
-
-
-
-
-
-
-
+## Popunjavanje datoteka
+* ListAdapter - 
