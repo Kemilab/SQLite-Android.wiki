@@ -32,7 +32,12 @@ Kako ROOM nije odmah ugrađena u Android potrebno je u datoteci "build.gradle.kt
 U plugins u istoj datoteci dodati sljedeće
 `id("com.google.devtools.ksp")`
 
-![image](https://github.com/Kemilab/SQLite-Android/assets/105297178/e8c5d63a-c36d-4bca-bc4f-0d65d8de19f9)  
+![image](https://github.com/Kemilab/SQLite-Android/assets/105297178/e8c5d63a-c36d-4bca-bc4f-0d65d8de19f9)
+
+Kako ksp nije ugrađen u Android potrebno je u datoteci "build.gradle.kts **(Project)"** dodati u "plugins" sljedeću liniju. 
+`id("com.google.devtools.ksp") version "1.9.22-1.0.17" apply false`
+
+![image](https://github.com/Kemilab/SQLite-Android/assets/105297178/40b06542-5563-4c48-be59-6272ef762a48)
 
 **NAKON ZAVRŠETKA KLIKNUTI NA SYNC NOW (prikazat će se mala obavijest nakon uređivanja datoteke)**
 
