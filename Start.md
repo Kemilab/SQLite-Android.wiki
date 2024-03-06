@@ -106,5 +106,38 @@ U istom package-u kreirati ćemo 6 datoteka.
 
 ![image](https://github.com/Kemilab/SQLite-Android/assets/105297178/e49ad743-e372-4a61-9f0a-edf28f3a3f3a)
 
+
+***
+
+
 ## Popunjavanje datoteka
 **[Poveznica na data package](https://github.com/Kemilab/SQLite-Android/tree/main/app/src/main/java/com/example/androidtest/data)**
+
+
+***
+
+
+## Objašnjenja
+**Ukratko, sa našom bazom ne komuniciramo direktno.**
+Ako otvorite User.kt, možete vidjeti strukturu naše baze. Struktura je kreirana u data klasi user. Sama klasa je anotirana sa _@Entity(tableName = "analysis")_ slično kao i u SQL definiramo naziv naše tablice.
+
+## UserDao 
+Dao je naš _data access object_. To je interface koji nam omogućava komunikaciju sa bazom
+Svaka metoda ima svoju pripadajuću SQL sintaksu. Iz samog upita nad bazom može se iščitati koja metoda što radi
+
+## UserDatabase
+_@Databse(entities = [User::class], version = 1, exportSchema = false)_ stvaramo ROOM database i dodajemo njenu konfiguraciju. Metoda getDatabase stvaram privremenu instancu naše baze, koja se kada završimo upis u bazu uništava. Ovo je jako bitno kako bi bili sigurni da je integritet podataka uvijek isti.
+
+## UserRepository 
+Na početku je bilo rečeno kako mi nikada direktno ne "pričamo" sa bazom. Upravo nam ova datoteka služi kao _middleman_ za naš UI i bazu. Koristeči naš interface UserDao u listu LiveData upisujemo cijeli sadržaj baze.
+Metoda addUser dodaje novi zapis u bazu nakon što korisnik napravi 10 koraka. Metoda delete briše sadržaj naše baze (sam SQL upit možemo naći u UserDao).
+
+## UserViewModel
+ViewModel su naša "vrata" za implementaciju naše baze svugdje u aplikaciji. Deklarirajući sam ViewModel u bilom kojem dijelu aplikaciju možemo brisati, pisati i uređivati podatke u bazi.
+
+## ListAdapter
+Na kraju naš adapter "pročešljava" podatke iz naše liste. I služi za prikaz podataka u našem RecyclerView. 
+
+
+***
+
