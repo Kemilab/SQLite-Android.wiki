@@ -85,6 +85,8 @@ Zadnja stvar u ovoj datoteci je funkcija koja šalje signal da želimo nešto up
         }
     }
 
+     private lateinit var mUserViewModel: UserViewModel
+
 ***
 
 ## Kreiranje paketa i strukture
