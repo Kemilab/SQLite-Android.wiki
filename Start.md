@@ -118,6 +118,7 @@ U istom package-u kreirati ćemo 6 datoteka.
 
 
 ## Objašnjenja
+## User
 **Ukratko, sa našom bazom ne komuniciramo direktno.**
 Ako otvorite User.kt, možete vidjeti strukturu naše baze. Struktura je kreirana u data klasi user. Sama klasa je anotirana sa _@Entity(tableName = "analysis")_ slično kao i u SQL definiramo naziv naše tablice.
 
