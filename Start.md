@@ -139,6 +139,10 @@ ViewModel su naša "vrata" za implementaciju naše baze svugdje u aplikaciji. De
 ## ListAdapter
 Na kraju naš adapter "pročešljava" podatke iz naše liste. I služi za prikaz podataka u našem RecyclerView. 
 
-
 ***
+## Prikaz podataka u našem Analytics Activity
+[Kod za Analytics Activity](https://github.com/Kemilab/SQLite-Android/blob/main/app/src/main/java/com/example/androidtest/AnalyticsActivity.kt)
 
+## Kod za naš xml za analytics
+[xml file](https://github.com/Kemilab/SQLite-Android/blob/main/app/src/main/res/layout/activity_analytics.xml)
+Ovdje koristimo recyclerview. On nam omogućava prikaz samo podataka koji korisnik vidi, dok se ostali učitavaju kako korisnik lista. To ja odličan način smanjivanja količine potrebne memorija u aplikaciji.
